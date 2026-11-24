@@ -26,11 +26,11 @@
         {
           "name": "cauly-sdk-uat-3.5.49.aar",
           "url": "cauly-sdk-uat-3.5.49.aar",
-          "size": 1069093,
-          "sha512": "b73f606e7ca5d791ceb3f7df7301dd7efc23f30adb1df71585ea682fb4e162f5f27bb220ebe4927b80ac2c85bf39f94f4d9b35ace7781427cdca0b98735e0eb0",
-          "sha256": "f50b2eabea3a0d3b2f432672e39eb552b246a7d7b99ee144a0ce034d47493995",
-          "sha1": "f638136df45073e6e54c22cdec8c5a328e1d1502",
-          "md5": "0546bda27b11f6032b534f3bcd032ee8"
+          "size": 1071162,
+          "sha512": "d8629b951eb7e1056e280808a9e206aa15815f22106b5aff2f94970b8be1c2d14998d6e568736f314eec34542dbd4e1cc74c688a56cfd51f600dbb25b36d84b1",
+          "sha256": "9fc921a2c71104f1ebc6df4474edc61e8aa82590ce038c47892efeb44d8c4728",
+          "sha1": "57f84d17c0f0e5476dcc9fe84b49fdc3c1c155a7",
+          "md5": "4acadbf4b1271c61a54b30433e947495"
         }
       ]
     },
@@ -97,11 +97,11 @@
         {
           "name": "cauly-sdk-uat-3.5.49.aar",
           "url": "cauly-sdk-uat-3.5.49.aar",
-          "size": 1069093,
-          "sha512": "b73f606e7ca5d791ceb3f7df7301dd7efc23f30adb1df71585ea682fb4e162f5f27bb220ebe4927b80ac2c85bf39f94f4d9b35ace7781427cdca0b98735e0eb0",
-          "sha256": "f50b2eabea3a0d3b2f432672e39eb552b246a7d7b99ee144a0ce034d47493995",
-          "sha1": "f638136df45073e6e54c22cdec8c5a328e1d1502",
-          "md5": "0546bda27b11f6032b534f3bcd032ee8"
+          "size": 1071162,
+          "sha512": "d8629b951eb7e1056e280808a9e206aa15815f22106b5aff2f94970b8be1c2d14998d6e568736f314eec34542dbd4e1cc74c688a56cfd51f600dbb25b36d84b1",
+          "sha256": "9fc921a2c71104f1ebc6df4474edc61e8aa82590ce038c47892efeb44d8c4728",
+          "sha1": "57f84d17c0f0e5476dcc9fe84b49fdc3c1c155a7",
+          "md5": "4acadbf4b1271c61a54b30433e947495"
         }
       ]
     }
