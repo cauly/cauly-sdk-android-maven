@@ -1,0 +1,109 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.fsn.cauly",
+    "module": "cauly-sdk-uat",
+    "version": "3.5.50",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "uatDebugApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "cauly-sdk-uat-3.5.50.aar",
+          "url": "cauly-sdk-uat-3.5.50.aar",
+          "size": 1077981,
+          "sha512": "10c6a5b449bf5df34a8483afab9917cc4a3bbca267b26c319984663e522e91b23460e53b580eb364e9c206b90aa013254c8a47a8d73f67bc540c8fbd8c99db76",
+          "sha256": "ea104ebb7e2c0c5ecfe46020def616f765717548cb0ad8884a6a266b9b43470d",
+          "sha1": "db360637487a209563a1c1581bb9f3ea84dc084b",
+          "md5": "63c08bf0a9ce4d92bba6f764337d21ab"
+        }
+      ]
+    },
+    {
+      "name": "uatDebugRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.2.1"
+          }
+        },
+        {
+          "group": "androidx.constraintlayout",
+          "module": "constraintlayout",
+          "version": {
+            "requires": "2.0.4"
+          }
+        },
+        {
+          "group": "androidx.recyclerview",
+          "module": "recyclerview",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "androidx.browser",
+          "module": "browser",
+          "version": {
+            "requires": "1.8.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-ads-identifier",
+          "version": {
+            "requires": "17.0.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-appset",
+          "version": {
+            "requires": "16.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "cauly-sdk-uat-3.5.50.aar",
+          "url": "cauly-sdk-uat-3.5.50.aar",
+          "size": 1077981,
+          "sha512": "10c6a5b449bf5df34a8483afab9917cc4a3bbca267b26c319984663e522e91b23460e53b580eb364e9c206b90aa013254c8a47a8d73f67bc540c8fbd8c99db76",
+          "sha256": "ea104ebb7e2c0c5ecfe46020def616f765717548cb0ad8884a6a266b9b43470d",
+          "sha1": "db360637487a209563a1c1581bb9f3ea84dc084b",
+          "md5": "63c08bf0a9ce4d92bba6f764337d21ab"
+        }
+      ]
+    }
+  ]
+}
